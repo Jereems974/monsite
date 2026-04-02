@@ -1,0 +1,126 @@
+/* Styles Généraux */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+
+header {
+    background: #2d3436;
+    color: white;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=2070') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Sections Documentaires */
+.doc-section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.alt-bg {
+    background: #f4f4f4;
+    max-width: 100%;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.grid-container.reverse {
+    direction: rtl; 
+}
+
+.grid-container.reverse .text-block {
+    direction: ltr;
+}
+
+.image-block img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+h3 {
+    font-size: 1.5rem;       
+    font-weight: bold;      
+    color: #2c3e50;          
+    margin-top: 30px;         
+    margin-bottom: 15px;     
+    border-left: 5px solid #27ae60; 
+    padding-left: 15px;      
+}
+
+.image-eleve img {
+    width: 100%;           /* L'image s'adapte à la largeur de l'écran */
+    max-width: 150px;      /* Elle ne dépassera pas 600 pixels de large */
+    height: auto;          /* Garde les bonnes proportions */
+    display: inside;        /* Permet de la centrer */
+    margin: 20px auto;     /* Centre l'image avec un peu d'espace autour */
+    border-radius: 10px;   /* Arrondit légèrement les coins */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Ajoute une petite ombre portée */
+}
+.video-local-container {
+    max-width: 800px;      /* Largeur max de la vidéo */
+    margin: 20px auto;     /* Centrage horizontal */
+    border-radius: 12px;   /* Coins arrondis */
+    overflow: hidden;      /* Pour que les coins soient vraiment arrondis */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* Ombre pour le style */
+}
+
+video {
+    display: block;
+}
